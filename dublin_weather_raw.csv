@@ -1,0 +1,85 @@
+city,day,period,weather_metric,value
+Dublin,Friday,Afternoon,Forecast,Mostly sunny.
+Dublin,Friday,Evening,Forecast,Overcast.
+Dublin,Saturday,Night,Forecast,Scatt­erred clouds.
+Dublin,Saturday,Morning,Forecast,Scatt­erred clouds.
+Dublin,Saturday,Afternoon,Forecast,Broken clouds.
+Dublin,Saturday,Evening,Forecast,Mostly clear.
+Dublin,Sunday,Night,Forecast,Clear.
+Dublin,Friday,Afternoon,Temperature,55 °F
+Dublin,Friday,Evening,Temperature,41 °F
+Dublin,Saturday,Night,Temperature,38 °F
+Dublin,Saturday,Morning,Temperature,41 °F
+Dublin,Saturday,Afternoon,Temperature,54 °F
+Dublin,Saturday,Evening,Temperature,41 °F
+Dublin,Sunday,Night,Temperature,36 °F
+Dublin,Friday,Afternoon,Feels Like,54 °F
+Dublin,Friday,Evening,Feels Like,41 °F
+Dublin,Saturday,Night,Feels Like,38 °F
+Dublin,Saturday,Morning,Feels Like,41 °F
+Dublin,Saturday,Afternoon,Feels Like,53 °F
+Dublin,Saturday,Evening,Feels Like,41 °F
+Dublin,Sunday,Night,Feels Like,34 °F
+Dublin,Friday,Afternoon,Wind Speed,5 mph
+Dublin,Friday,Evening,Wind Speed,1 mph
+Dublin,Saturday,Night,Wind Speed,1 mph
+Dublin,Saturday,Morning,Wind Speed,3 mph
+Dublin,Saturday,Afternoon,Wind Speed,6 mph
+Dublin,Saturday,Evening,Wind Speed,2 mph
+Dublin,Sunday,Night,Wind Speed,3 mph
+Dublin,Friday,Afternoon,Wind Direction,"N
+↑"
+Dublin,Friday,Evening,Wind Direction,"NE
+↑"
+Dublin,Saturday,Night,Wind Direction,"WNW
+↑"
+Dublin,Saturday,Morning,Wind Direction,"N
+↑"
+Dublin,Saturday,Afternoon,Wind Direction,"N
+↑"
+Dublin,Saturday,Evening,Wind Direction,"E
+↑"
+Dublin,Sunday,Night,Wind Direction,"ENE
+↑"
+Dublin,Friday,Afternoon,Humidity,56%
+Dublin,Friday,Evening,Humidity,83%
+Dublin,Saturday,Night,Humidity,85%
+Dublin,Saturday,Morning,Humidity,70%
+Dublin,Saturday,Afternoon,Humidity,41%
+Dublin,Saturday,Evening,Humidity,59%
+Dublin,Sunday,Night,Humidity,63%
+Dublin,Friday,Afternoon,Dew Point,39 °F
+Dublin,Friday,Evening,Dew Point,36 °F
+Dublin,Saturday,Night,Dew Point,34 °F
+Dublin,Saturday,Morning,Dew Point,32 °F
+Dublin,Saturday,Afternoon,Dew Point,31 °F
+Dublin,Saturday,Evening,Dew Point,28 °F
+Dublin,Sunday,Night,Dew Point,25 °F
+Dublin,Friday,Afternoon,Visibility,8 mi
+Dublin,Friday,Evening,Visibility,6 mi
+Dublin,Saturday,Night,Visibility,5 mi
+Dublin,Saturday,Morning,Visibility,7 mi
+Dublin,Saturday,Afternoon,Visibility,8 mi
+Dublin,Saturday,Evening,Visibility,6 mi
+Dublin,Sunday,Night,Visibility,6 mi
+Dublin,Friday,Afternoon,Probability of Precipitation,0%
+Dublin,Friday,Evening,Probability of Precipitation,0%
+Dublin,Saturday,Night,Probability of Precipitation,0%
+Dublin,Saturday,Morning,Probability of Precipitation,0%
+Dublin,Saturday,Afternoon,Probability of Precipitation,1%
+Dublin,Saturday,Evening,Probability of Precipitation,0%
+Dublin,Sunday,Night,Probability of Precipitation,0%
+Dublin,Friday,Afternoon,Amount of Rain,"0.00"""
+Dublin,Friday,Evening,Amount of Rain,"0.00"""
+Dublin,Saturday,Night,Amount of Rain,"0.00"""
+Dublin,Saturday,Morning,Amount of Rain,"0.00"""
+Dublin,Saturday,Afternoon,Amount of Rain,"0.00"""
+Dublin,Saturday,Evening,Amount of Rain,"0.00"""
+Dublin,Sunday,Night,Amount of Rain,"0.00"""
+Dublin,Friday,Afternoon,Amount of Snow,"0.00"""
+Dublin,Friday,Evening,Amount of Snow,"0.00"""
+Dublin,Saturday,Night,Amount of Snow,"0.00"""
+Dublin,Saturday,Morning,Amount of Snow,"0.00"""
+Dublin,Saturday,Afternoon,Amount of Snow,"0.00"""
+Dublin,Saturday,Evening,Amount of Snow,"0.00"""
+Dublin,Sunday,Night,Amount of Snow,"0.00"""

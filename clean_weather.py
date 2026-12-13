@@ -59,13 +59,11 @@ def clean_weather():
             .str.strip()
         )
 
-    # Remove line breaks and arrows from wind direction values
+    # Keep only valid compass directions in wind direction values
     wind_mask = clean_df["weather_metric"] == "Wind Direction"
     clean_df.loc[wind_mask, "value"] = (
         clean_df.loc[wind_mask, "value"]
-        .str.replace("\n", " ", regex=False)
-        .str.replace("↑", "", regex=False)
-        .str.strip()
+        .str.extract(r"\b(NNE|ENE|ESE|SSE|SSW|WSW|WNW|NNW|N|NE|SE|S|SW|NW|E|W)\b", expand=False)
     )
 
     # Clean forecast descriptions:

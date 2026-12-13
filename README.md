@@ -42,6 +42,28 @@ The raw CSV file (`dublin_weather_raw.csv`) contains five columns:
 - `weather_metric` — weather characteristic.
 - `value` — recorded value.
 
+## Cleaned Dataset
+
+The cleaning script (`clean_weather.py`) uses Pandas to clean and transform the raw weather data.
+
+The cleaning process includes:
+
+- Removing leading and trailing whitespace.
+- Handling missing values and removing incomplete records.
+- Removing duplicate records.
+- Cleaning weather descriptions and wind direction values.
+- Removing measurement units from numeric values.
+- Converting numeric weather measurements to numeric data types.
+- Reshaping the dataset from long format to wide format.
+- Sorting forecast periods chronologically.
+
+The cleaned dataset (`dublin_weather_clean.csv`) contains:
+
+- 7 rows, one for each forecast period.
+- 14 columns, including city, day, period, and 11 weather metrics.
+
+Each row represents one forecast period, with weather metrics stored in separate columns.
+
 ## Installation
 
 Clone the repository:
@@ -66,18 +88,25 @@ pip install -r requirements.txt
 
 ## How to Run
 
-Run the weather scraper:
+First, run the weather scraper:
 
 ```bash
 python scrape_weather.py
 ```
 
-The script opens a Chrome browser, retrieves the weather forecast, and saves the raw data to `dublin_weather_raw.csv` in the project directory.
+The script opens a Chrome browser, retrieves the weather forecast, and saves the raw data to `dublin_weather_raw.csv`.
+
+Next, run the data cleaning and transformation script:
+
+```bash
+python clean_weather.py
+```
+
+The script reads `dublin_weather_raw.csv`, cleans and transforms the data, and saves the result to `dublin_weather_clean.csv`.
 
 ## Future Work
 
 The project will be expanded with:
 
-- Data cleaning and transformation using Pandas.
-- Storage of cleaned data in a SQLite database.
+- Storage of cleaned weather data in a SQLite database.
 - Interactive visualizations and a dashboard using Streamlit.

@@ -4,10 +4,17 @@ import pandas as pd
 INPUT_FILE = "dublin_weather_raw.csv"
 OUTPUT_FILE = "dublin_weather_clean.csv"
 
-
 def clean_weather():
     # Load the raw CSV file into a Pandas DataFrame
     df = pd.read_csv(INPUT_FILE)
+
+    # Verify that Pandas recognizes the CSV text columns as str.
+    # Testing confirms that include="str" selects all six columns.
+    print("Column dtypes:")
+    print(df.dtypes)
+
+    print("\nColumns selected by include='str':")
+    print(df.select_dtypes(include="str").columns.tolist())
 
     # Display the original dataset statistics before cleaning
     print("BEFORE CLEANING")
@@ -27,7 +34,7 @@ def clean_weather():
 
     # Remove rows with missing values in required columns
     required_columns = [
-        "city", "day", "period", "weather_metric", "value"
+        "city", "date", "day", "period", "weather_metric", "value"
     ]
     clean_df = clean_df.dropna(subset=required_columns)
 
@@ -89,7 +96,7 @@ def clean_weather():
 
     # Reshape the data so each forecast period occupies one row
     wide_df = clean_df.pivot(
-        index=["city", "day", "period"],
+        index=["city", "date", "day", "period"],
         columns="metric_column",
         values="value"
     ).reset_index()
@@ -106,18 +113,14 @@ def clean_weather():
         wide_df[column] = pd.to_numeric(wide_df[column], errors="coerce")
 
     # Sort forecast periods in chronological order
-    day_order = ["Friday", "Saturday", "Sunday"]
     period_order = ["Night", "Morning", "Afternoon", "Evening"]
 
-    wide_df["day"] = pd.Categorical(
-        wide_df["day"], categories=day_order, ordered=True
-    )
     wide_df["period"] = pd.Categorical(
         wide_df["period"], categories=period_order, ordered=True
     )
 
     wide_df = wide_df.sort_values(
-        ["day", "period"]
+        ["date", "period"]
     ).reset_index(drop=True)
 
     # Display the cleaned dataset statistics

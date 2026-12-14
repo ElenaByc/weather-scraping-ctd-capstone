@@ -1,9 +1,9 @@
-
 import pandas as pd
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from datetime import datetime, timedelta
 
 URL = "https://www.timeanddate.com/weather/@5344157"
 OUTPUT_FILE = "dublin_weather_raw.csv"
@@ -19,6 +19,9 @@ def scrape_weather():
             EC.presence_of_element_located((By.ID, "wt-48"))
         )
 
+        current_time = driver.find_element(By.ID, "wtct").text
+        current_date = datetime.strptime(current_time, "%b %d, %Y at %I:%M:%S %p").date()
+
         # Extract days and time periods
         header_rows = table.find_elements(By.CSS_SELECTOR, "thead tr")
         day_cells = header_rows[0].find_elements(By.TAG_NAME, "th")
@@ -30,6 +33,16 @@ def scrape_weather():
 
         periods = [cell.text.strip() for cell in period_cells[1:]]
 
+        forecast_dates = []
+
+        for day in days:
+            days_ahead = (["Monday", "Tuesday", "Wednesday", "Thursday",
+                        "Friday", "Saturday", "Sunday"].index(day)
+                        - current_date.weekday()) % 7
+
+            forecast_dates.append(current_date + timedelta(days=days_ahead))
+
+        
         # Extract weather data
         rows = table.find_elements(By.CSS_SELECTOR, "tbody tr")
         weather_data = []
@@ -53,9 +66,11 @@ def scrape_weather():
 
                 values.append(value)
 
-            for day, period, value in zip(days, periods, values):
+            # for day, period, value in zip(days, periods, values):
+            for date, day, period, value in zip(forecast_dates, days, periods, values):
                 weather_data.append({
                     "city": "Dublin",
+                    "date": date,
                     "day": day,
                     "period": period,
                     "weather_metric": label,

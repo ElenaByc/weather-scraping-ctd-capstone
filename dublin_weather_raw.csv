@@ -1,85 +1,85 @@
-city,day,period,weather_metric,value
-Dublin,Friday,Afternoon,Forecast,Mostly sunny.
-Dublin,Friday,Evening,Forecast,Overcast.
-Dublin,Saturday,Night,Forecast,Scatt­erred clouds.
-Dublin,Saturday,Morning,Forecast,Scatt­erred clouds.
-Dublin,Saturday,Afternoon,Forecast,Broken clouds.
-Dublin,Saturday,Evening,Forecast,Mostly clear.
-Dublin,Sunday,Night,Forecast,Clear.
-Dublin,Friday,Afternoon,Temperature,55 °F
-Dublin,Friday,Evening,Temperature,41 °F
-Dublin,Saturday,Night,Temperature,38 °F
-Dublin,Saturday,Morning,Temperature,41 °F
-Dublin,Saturday,Afternoon,Temperature,54 °F
-Dublin,Saturday,Evening,Temperature,41 °F
-Dublin,Sunday,Night,Temperature,36 °F
-Dublin,Friday,Afternoon,Feels Like,54 °F
-Dublin,Friday,Evening,Feels Like,41 °F
-Dublin,Saturday,Night,Feels Like,38 °F
-Dublin,Saturday,Morning,Feels Like,41 °F
-Dublin,Saturday,Afternoon,Feels Like,53 °F
-Dublin,Saturday,Evening,Feels Like,41 °F
-Dublin,Sunday,Night,Feels Like,34 °F
-Dublin,Friday,Afternoon,Wind Speed,5 mph
-Dublin,Friday,Evening,Wind Speed,1 mph
-Dublin,Saturday,Night,Wind Speed,1 mph
-Dublin,Saturday,Morning,Wind Speed,3 mph
-Dublin,Saturday,Afternoon,Wind Speed,6 mph
-Dublin,Saturday,Evening,Wind Speed,2 mph
-Dublin,Sunday,Night,Wind Speed,3 mph
-Dublin,Friday,Afternoon,Wind Direction,"N
+city,date,day,period,weather_metric,value
+Dublin,2026-12-13,Sunday,Evening,Forecast,Mostly clear.
+Dublin,2026-12-14,Monday,Night,Forecast,Clear.
+Dublin,2026-12-14,Monday,Morning,Forecast,Sunny.
+Dublin,2026-12-14,Monday,Afternoon,Forecast,Sunny.
+Dublin,2026-12-14,Monday,Evening,Forecast,Clear.
+Dublin,2026-12-15,Tuesday,Night,Forecast,Clear.
+Dublin,2026-12-15,Tuesday,Morning,Forecast,High level clouds.
+Dublin,2026-12-13,Sunday,Evening,Temperature,39 °F
+Dublin,2026-12-14,Monday,Night,Temperature,38 °F
+Dublin,2026-12-14,Monday,Morning,Temperature,42 °F
+Dublin,2026-12-14,Monday,Afternoon,Temperature,62 °F
+Dublin,2026-12-14,Monday,Evening,Temperature,45 °F
+Dublin,2026-12-15,Tuesday,Night,Temperature,42 °F
+Dublin,2026-12-15,Tuesday,Morning,Temperature,44 °F
+Dublin,2026-12-13,Sunday,Evening,Feels Like,39 °F
+Dublin,2026-12-14,Monday,Night,Feels Like,36 °F
+Dublin,2026-12-14,Monday,Morning,Feels Like,42 °F
+Dublin,2026-12-14,Monday,Afternoon,Feels Like,62 °F
+Dublin,2026-12-14,Monday,Evening,Feels Like,45 °F
+Dublin,2026-12-15,Tuesday,Night,Feels Like,42 °F
+Dublin,2026-12-15,Tuesday,Morning,Feels Like,44 °F
+Dublin,2026-12-13,Sunday,Evening,Wind Speed,2 mph
+Dublin,2026-12-14,Monday,Night,Wind Speed,3 mph
+Dublin,2026-12-14,Monday,Morning,Wind Speed,3 mph
+Dublin,2026-12-14,Monday,Afternoon,Wind Speed,1 mph
+Dublin,2026-12-14,Monday,Evening,Wind Speed,1 mph
+Dublin,2026-12-15,Tuesday,Night,Wind Speed,1 mph
+Dublin,2026-12-15,Tuesday,Morning,Wind Speed,3 mph
+Dublin,2026-12-13,Sunday,Evening,Wind Direction,"ENE
 ↑"
-Dublin,Friday,Evening,Wind Direction,"NE
+Dublin,2026-12-14,Monday,Night,Wind Direction,"ENE
 ↑"
-Dublin,Saturday,Night,Wind Direction,"WNW
+Dublin,2026-12-14,Monday,Morning,Wind Direction,"NE
 ↑"
-Dublin,Saturday,Morning,Wind Direction,"N
+Dublin,2026-12-14,Monday,Afternoon,Wind Direction,"N
 ↑"
-Dublin,Saturday,Afternoon,Wind Direction,"N
+Dublin,2026-12-14,Monday,Evening,Wind Direction,"S
 ↑"
-Dublin,Saturday,Evening,Wind Direction,"E
+Dublin,2026-12-15,Tuesday,Night,Wind Direction,"S
 ↑"
-Dublin,Sunday,Night,Wind Direction,"ENE
+Dublin,2026-12-15,Tuesday,Morning,Wind Direction,"NE
 ↑"
-Dublin,Friday,Afternoon,Humidity,56%
-Dublin,Friday,Evening,Humidity,83%
-Dublin,Saturday,Night,Humidity,85%
-Dublin,Saturday,Morning,Humidity,70%
-Dublin,Saturday,Afternoon,Humidity,41%
-Dublin,Saturday,Evening,Humidity,59%
-Dublin,Sunday,Night,Humidity,63%
-Dublin,Friday,Afternoon,Dew Point,39 °F
-Dublin,Friday,Evening,Dew Point,36 °F
-Dublin,Saturday,Night,Dew Point,34 °F
-Dublin,Saturday,Morning,Dew Point,32 °F
-Dublin,Saturday,Afternoon,Dew Point,31 °F
-Dublin,Saturday,Evening,Dew Point,28 °F
-Dublin,Sunday,Night,Dew Point,25 °F
-Dublin,Friday,Afternoon,Visibility,8 mi
-Dublin,Friday,Evening,Visibility,6 mi
-Dublin,Saturday,Night,Visibility,5 mi
-Dublin,Saturday,Morning,Visibility,7 mi
-Dublin,Saturday,Afternoon,Visibility,8 mi
-Dublin,Saturday,Evening,Visibility,6 mi
-Dublin,Sunday,Night,Visibility,6 mi
-Dublin,Friday,Afternoon,Probability of Precipitation,0%
-Dublin,Friday,Evening,Probability of Precipitation,0%
-Dublin,Saturday,Night,Probability of Precipitation,0%
-Dublin,Saturday,Morning,Probability of Precipitation,0%
-Dublin,Saturday,Afternoon,Probability of Precipitation,1%
-Dublin,Saturday,Evening,Probability of Precipitation,0%
-Dublin,Sunday,Night,Probability of Precipitation,0%
-Dublin,Friday,Afternoon,Amount of Rain,"0.00"""
-Dublin,Friday,Evening,Amount of Rain,"0.00"""
-Dublin,Saturday,Night,Amount of Rain,"0.00"""
-Dublin,Saturday,Morning,Amount of Rain,"0.00"""
-Dublin,Saturday,Afternoon,Amount of Rain,"0.00"""
-Dublin,Saturday,Evening,Amount of Rain,"0.00"""
-Dublin,Sunday,Night,Amount of Rain,"0.00"""
-Dublin,Friday,Afternoon,Amount of Snow,"0.00"""
-Dublin,Friday,Evening,Amount of Snow,"0.00"""
-Dublin,Saturday,Night,Amount of Snow,"0.00"""
-Dublin,Saturday,Morning,Amount of Snow,"0.00"""
-Dublin,Saturday,Afternoon,Amount of Snow,"0.00"""
-Dublin,Saturday,Evening,Amount of Snow,"0.00"""
-Dublin,Sunday,Night,Amount of Snow,"0.00"""
+Dublin,2026-12-13,Sunday,Evening,Humidity,66%
+Dublin,2026-12-14,Monday,Night,Humidity,71%
+Dublin,2026-12-14,Monday,Morning,Humidity,78%
+Dublin,2026-12-14,Monday,Afternoon,Humidity,52%
+Dublin,2026-12-14,Monday,Evening,Humidity,86%
+Dublin,2026-12-15,Tuesday,Night,Humidity,88%
+Dublin,2026-12-15,Tuesday,Morning,Humidity,91%
+Dublin,2026-12-13,Sunday,Evening,Dew Point,28 °F
+Dublin,2026-12-14,Monday,Night,Dew Point,29 °F
+Dublin,2026-12-14,Monday,Morning,Dew Point,36 °F
+Dublin,2026-12-14,Monday,Afternoon,Dew Point,44 °F
+Dublin,2026-12-14,Monday,Evening,Dew Point,41 °F
+Dublin,2026-12-15,Tuesday,Night,Dew Point,39 °F
+Dublin,2026-12-15,Tuesday,Morning,Dew Point,42 °F
+Dublin,2026-12-13,Sunday,Evening,Visibility,6 mi
+Dublin,2026-12-14,Monday,Night,Visibility,6 mi
+Dublin,2026-12-14,Monday,Morning,Visibility,7 mi
+Dublin,2026-12-14,Monday,Afternoon,Visibility,7 mi
+Dublin,2026-12-14,Monday,Evening,Visibility,6 mi
+Dublin,2026-12-15,Tuesday,Night,Visibility,6 mi
+Dublin,2026-12-15,Tuesday,Morning,Visibility,7 mi
+Dublin,2026-12-13,Sunday,Evening,Probability of Precipitation,0%
+Dublin,2026-12-14,Monday,Night,Probability of Precipitation,0%
+Dublin,2026-12-14,Monday,Morning,Probability of Precipitation,0%
+Dublin,2026-12-14,Monday,Afternoon,Probability of Precipitation,0%
+Dublin,2026-12-14,Monday,Evening,Probability of Precipitation,0%
+Dublin,2026-12-15,Tuesday,Night,Probability of Precipitation,0%
+Dublin,2026-12-15,Tuesday,Morning,Probability of Precipitation,0%
+Dublin,2026-12-13,Sunday,Evening,Amount of Rain,"0.00"""
+Dublin,2026-12-14,Monday,Night,Amount of Rain,"0.00"""
+Dublin,2026-12-14,Monday,Morning,Amount of Rain,"0.00"""
+Dublin,2026-12-14,Monday,Afternoon,Amount of Rain,"0.00"""
+Dublin,2026-12-14,Monday,Evening,Amount of Rain,"0.00"""
+Dublin,2026-12-15,Tuesday,Night,Amount of Rain,"0.00"""
+Dublin,2026-12-15,Tuesday,Morning,Amount of Rain,"0.00"""
+Dublin,2026-12-13,Sunday,Evening,Amount of Snow,"0.00"""
+Dublin,2026-12-14,Monday,Night,Amount of Snow,"0.00"""
+Dublin,2026-12-14,Monday,Morning,Amount of Snow,"0.00"""
+Dublin,2026-12-14,Monday,Afternoon,Amount of Snow,"0.00"""
+Dublin,2026-12-14,Monday,Evening,Amount of Snow,"0.00"""
+Dublin,2026-12-15,Tuesday,Night,Amount of Snow,"0.00"""
+Dublin,2026-12-15,Tuesday,Morning,Amount of Snow,"0.00"""

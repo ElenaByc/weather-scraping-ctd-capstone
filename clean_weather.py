@@ -2,7 +2,7 @@
 import pandas as pd
 import argparse
 from pathlib import Path
-from cities import CITIES
+from cities import CITIES, get_city_display_name
 
 def clean_weather(city_key):
     input_file = f"{city_key}_weather_raw.csv"
@@ -14,6 +14,10 @@ def clean_weather(city_key):
 
     # Load the raw CSV file into a Pandas DataFrame
     df = pd.read_csv(input_file)
+
+    # Replace the city name with its full display name
+    city_name = get_city_display_name(CITIES[city_key])
+    df["city"] = city_name
 
     # Verify that Pandas recognizes the CSV text columns as str.
     # Testing confirms that include="str" selects all six columns.

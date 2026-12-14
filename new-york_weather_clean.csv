@@ -1,0 +1,8 @@
+city,date,day,period,dew_point_f,feels_like_f,forecast,humidity_pct,precipitation_probability_pct,rain_amount_in,snow_amount_in,temperature_f,visibility_mi,wind_direction,wind_speed_mph
+"New York, NY, USA",2026-12-14,Monday,Afternoon,53,57,Rain showers. Overcast,79,56,0.19,0.0,60,4,S,14
+"New York, NY, USA",2026-12-14,Monday,Evening,56,60,Heavy rain. Overcast,85,76,0.56,0.0,60,2,SE,22
+"New York, NY, USA",2026-12-15,Tuesday,Night,58,62,Rain. Overcast,84,43,0.16,0.0,62,4,S,10
+"New York, NY, USA",2026-12-15,Tuesday,Morning,58,63,Rain. Overcast,83,37,0.11,0.0,63,2,S,6
+"New York, NY, USA",2026-12-15,Tuesday,Afternoon,56,64,Drizzle. Overcast,76,42,0.03,0.0,64,3,SSW,8
+"New York, NY, USA",2026-12-15,Tuesday,Evening,50,58,Rain showers. Overcast,74,54,0.13,0.0,58,5,WNW,5
+"New York, NY, USA",2026-12-16,Wednesday,Night,42,47,Rain. Overcast,72,62,0.17,0.0,51,4,W,10

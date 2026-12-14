@@ -1,0 +1,8 @@
+city,date,day,period,dew_point_f,feels_like_f,forecast,humidity_pct,precipitation_probability_pct,rain_amount_in,snow_amount_in,temperature_f,visibility_mi,wind_direction,wind_speed_mph
+"Dublin, Ireland",2026-12-14,Monday,Evening,51,54,Drizzle. Overcast,85,16,0.02,0.0,56,3,WSW,7
+"Dublin, Ireland",2026-12-15,Tuesday,Night,45,49,Sprinkles. Overcast,83,0,0.01,0.0,50,5,SSW,4
+"Dublin, Ireland",2026-12-15,Tuesday,Morning,46,51,Sprinkles. Overcast,85,22,0.03,0.0,51,4,S,3
+"Dublin, Ireland",2026-12-15,Tuesday,Afternoon,49,51,Rain showers. Overcast,80,64,0.11,0.0,55,3,SSW,14
+"Dublin, Ireland",2026-12-15,Tuesday,Evening,45,48,Rain. Overcast,82,48,0.13,0.0,50,3,WSW,7
+"Dublin, Ireland",2026-12-16,Wednesday,Night,45,47,Rain. Overcast,81,37,0.06,0.0,51,4,W,9
+"Dublin, Ireland",2026-12-16,Wednesday,Morning,38,40,Drizzle. Overcast,78,10,0.02,0.0,45,5,SW,9

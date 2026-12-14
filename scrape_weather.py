@@ -4,16 +4,17 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from datetime import datetime, timedelta
+import argparse
+from cities import CITIES
 
-URL = "https://www.timeanddate.com/weather/@5344157"
-OUTPUT_FILE = "dublin_weather_raw.csv"
 
-
-def scrape_weather():
+def scrape_weather(city_key):
+    city = CITIES[city_key]
+    output_file = f"{city_key}_weather_raw.csv"
     driver = webdriver.Chrome()
 
     try:
-        driver.get(URL)
+        driver.get(city["url"])
 
         table = WebDriverWait(driver, 30).until(
             EC.presence_of_element_located((By.ID, "wt-48"))
@@ -69,7 +70,7 @@ def scrape_weather():
             # for day, period, value in zip(days, periods, values):
             for date, day, period, value in zip(forecast_dates, days, periods, values):
                 weather_data.append({
-                    "city": "Dublin",
+                    "city": city["name"],
                     "date": date,
                     "day": day,
                     "period": period,
@@ -78,9 +79,9 @@ def scrape_weather():
                 })
 
         df = pd.DataFrame(weather_data)
-        df.to_csv(OUTPUT_FILE, index=False)
+        df.to_csv(output_file, index=False)
 
-        print(f"Saved {len(df)} records to {OUTPUT_FILE}")
+        print(f"Saved {len(df)} records to {output_file}")
         print(df.head(10))
 
     finally:
@@ -88,4 +89,8 @@ def scrape_weather():
 
 
 if __name__ == "__main__":
-    scrape_weather()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("city", choices=CITIES.keys())
+    args = parser.parse_args()
+
+    scrape_weather(args.city)

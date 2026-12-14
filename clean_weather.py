@@ -1,12 +1,19 @@
 
 import pandas as pd
+import argparse
+from pathlib import Path
+from cities import CITIES
 
-INPUT_FILE = "dublin_weather_raw.csv"
-OUTPUT_FILE = "dublin_weather_clean.csv"
+def clean_weather(city_key):
+    input_file = f"{city_key}_weather_raw.csv"
+    output_file = f"{city_key}_weather_clean.csv"
 
-def clean_weather():
+    if not Path(input_file).exists():
+        print(f"Error: Raw data file '{input_file}' not found.")
+        return
+
     # Load the raw CSV file into a Pandas DataFrame
-    df = pd.read_csv(INPUT_FILE)
+    df = pd.read_csv(input_file)
 
     # Verify that Pandas recognizes the CSV text columns as str.
     # Testing confirms that include="str" selects all six columns.
@@ -17,6 +24,7 @@ def clean_weather():
     print(df.select_dtypes(include="str").columns.tolist())
 
     # Display the original dataset statistics before cleaning
+    print()
     print("BEFORE CLEANING")
     print(f"Number of records: {len(df)}")
     print(f"Missing values:\n{df.isnull().sum()}")
@@ -132,10 +140,14 @@ def clean_weather():
     print(wide_df.to_string(index=False))
 
     # Save the cleaned and transformed dataset to a new CSV file
-    wide_df.to_csv(OUTPUT_FILE, index=False)
+    wide_df.to_csv(output_file, index=False)
 
-    print(f"\nSaved {len(wide_df)} records to {OUTPUT_FILE}")
+    print(f"\nSaved {len(wide_df)} records to {output_file}")
 
 
 if __name__ == "__main__":
-    clean_weather()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("city", choices=CITIES.keys())
+    args = parser.parse_args()
+
+    clean_weather(args.city)

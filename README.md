@@ -6,17 +6,13 @@ This project is part of the CTD Python for Data Analysis course.
 
 The project uses Selenium to scrape weather forecast data from [Timeanddate](https://www.timeanddate.com/weather/) and Pandas to clean and transform the collected data.
 
-The current scraper collects the 48-hour weather forecast for **Dublin, California, USA**.
-
-The forecast is organized into time periods rather than individual hourly observations.
+The scraper supports multiple cities in the United States. Available cities and their URLs are defined in `cities.py`.
 
 ## Current Dataset
 
-The initial raw dataset contains:
+The scraper collects 48-hour weather forecasts organized into time periods rather than individual hourly observations.
 
-- 7 forecast periods covering approximately 48 hours.
-- 11 weather metrics collected for each period.
-- 77 records in total.
+Each forecast contains 7 periods and 11 weather metrics, resulting in 77 raw records per city.
 
 ### Weather Metrics
 
@@ -34,9 +30,10 @@ The initial raw dataset contains:
 
 ### CSV Structure
 
-The raw CSV file (`dublin_weather_raw.csv`) contains five columns:
+The raw CSV file contains six columns:
 
 - `city` — city name.
+- `date` — forecast date.
 - `day` — day of the week.
 - `period` — time of day.
 - `weather_metric` — weather characteristic.
@@ -57,12 +54,12 @@ The cleaning process includes:
 - Reshaping the dataset from long format to wide format.
 - Sorting forecast periods chronologically.
 
-The cleaned dataset (`dublin_weather_clean.csv`) contains:
+The cleaned dataset (`{city}_weather_clean.csv`) contains:
 
 - 7 rows, one for each forecast period.
-- 14 columns, including city, day, period, and 11 weather metrics.
+- 15 columns, including city, date, day, period, and 11 weather metrics.
 
-Each row represents one forecast period, with weather metrics stored in separate columns.
+The output filename is based on the selected city.
 
 ## Installation
 
@@ -88,21 +85,31 @@ pip install -r requirements.txt
 
 ## How to Run
 
+Both scripts require a city key as a command-line argument.
+
+Available city keys are defined in `cities.py`:
+
+- `san-francisco`
+- `new-york`
+- `los-angeles`
+
 First, run the weather scraper:
 
 ```bash
-python scrape_weather.py
+python scrape_weather.py san-francisco
 ```
 
-The script opens a Chrome browser, retrieves the weather forecast, and saves the raw data to `dublin_weather_raw.csv`.
+The script opens a Chrome browser, retrieves the weather forecast, and saves the raw data to `san-francisco_weather_raw.csv`.
 
 Next, run the data cleaning and transformation script:
 
 ```bash
-python clean_weather.py
+python clean_weather.py san-francisco
 ```
 
-The script reads `dublin_weather_raw.csv`, cleans and transforms the data, and saves the result to `dublin_weather_clean.csv`.
+The script reads `san-francisco_weather_raw.csv`, cleans and transforms the data, and saves the result to `san-francisco_weather_clean.csv`.
+
+Replace `san-francisco` with another available city key to scrape and process a different city.
 
 ## Future Work
 

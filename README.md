@@ -151,6 +151,20 @@ Existing records for other dates, periods, and cities are preserved. The script 
 
 Running the loader again updates matching records without creating duplicates.
 
+## Weather Forecast Dashboard
+
+The project includes an interactive weather dashboard built with Streamlit and Plotly.
+
+The dashboard reads weather forecast data directly from the SQLite database (`weather_forecast.db`) and provides three interactive visualizations:
+
+- Temperature by forecast period.
+- Humidity by forecast period.
+- Wind speed by forecast period.
+
+Users can select one city or multiple cities from the dropdown menu to view an individual forecast or compare weather conditions across cities.
+
+By default, Dublin, CA, USA, and Dublin, Ireland, are selected to demonstrate the comparison feature. Although both cities share the same name, they are located in different countries and may have different weather conditions.
+
 ## Installation
 
 Clone the repository:
@@ -209,8 +223,45 @@ The script finds all `*_weather_clean.csv` files in the project directory and lo
 
 It automatically creates the database and tables if they do not already exist.
 
-## Future Work
+### 4. Run the Weather Dashboard
 
-The project will be expanded with:
+Make sure the SQLite database (`weather_forecast.db`) exists and contains weather forecast data.
 
-- Interactive visualizations and a dashboard using Streamlit.
+Start the Streamlit application:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+The dashboard will open in your web browser. If it does not open automatically, use the local URL displayed in the terminal.
+
+### 5. Using the Dashboard
+
+1. Use the **Select one or more cities** dropdown to choose the cities you want to view.
+2. Select one city to explore its weather forecast.
+3. Select multiple cities to compare their weather conditions.
+4. The temperature, humidity, and wind speed charts update automatically based on your selection.
+5. Scroll down to view all three charts.
+
+## Dashboard Screenshots
+
+### Dashboard Overview
+The dashboard title, city selection menu, and temperature comparison.
+
+![Dashboard Overview](dashboard_overview.png)
+
+### Humidity Comparison
+Humidity levels across the selected cities and forecast periods.
+
+![Humidity Comparison](dashboard_humidity.png)
+
+### Wind Speed Comparison
+Wind speed across the selected cities and forecast periods.
+
+![Wind Speed Comparison](dashboard_wind_speed.png)
+
+## Possible Future Improvements
+
+- Allow users to select which weather metrics they want to display on the dashboard.
+- Add more visualization types for exploring weather data.
+- Deploy the dashboard using Streamlit Community Cloud.

@@ -80,10 +80,20 @@ def clean_weather(city_key):
 
     # Keep only valid compass directions in wind direction values
     wind_mask = clean_df["weather_metric"] == "Wind Direction"
-    clean_df.loc[wind_mask, "value"] = (
-        clean_df.loc[wind_mask, "value"]
-        .str.extract(r"\b(NNE|ENE|ESE|SSE|SSW|WSW|WNW|NNW|N|NE|SE|S|SW|NW|E|W)\b", expand=False)
+    
+    extracted_directions = clean_df.loc[wind_mask, "value"].str.extract(
+        r"\b(NNE|ENE|ESE|SSE|SSW|WSW|WNW|NNW|N|NE|SE|S|SW|NW|E|W)\b",
+        expand=False
     )
+
+    # Check for wind direction values that could not be recognized
+    invalid_directions = extracted_directions.isna()
+
+    if invalid_directions.any():
+        print("Warning: Unrecognized wind direction values:")
+        print(clean_df.loc[wind_mask, "value"][invalid_directions].tolist())
+
+    clean_df.loc[wind_mask, "value"] = extracted_directions
 
     # Clean forecast descriptions:
     # Remove a hidden soft hyphen found in the scraped text,

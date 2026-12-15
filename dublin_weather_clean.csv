@@ -1,8 +1,0 @@
-city,day,period,dew_point_f,feels_like_f,forecast,humidity_pct,precipitation_probability_pct,rain_amount_in,snow_amount_in,temperature_f,visibility_mi,wind_direction,wind_speed_mph
-Dublin,Friday,Afternoon,39,54,Mostly sunny,56,0,0.0,0.0,55,8,N,5
-Dublin,Friday,Evening,36,41,Overcast,83,0,0.0,0.0,41,6,NE,1
-Dublin,Saturday,Night,34,38,Scattered clouds,85,0,0.0,0.0,38,5,WNW,1
-Dublin,Saturday,Morning,32,41,Scattered clouds,70,0,0.0,0.0,41,7,N,3
-Dublin,Saturday,Afternoon,31,53,Broken clouds,41,1,0.0,0.0,54,8,N,6
-Dublin,Saturday,Evening,28,41,Mostly clear,59,0,0.0,0.0,41,6,E,2
-Dublin,Sunday,Night,25,34,Clear,63,0,0.0,0.0,36,6,ENE,3

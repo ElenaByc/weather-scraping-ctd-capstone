@@ -1,0 +1,85 @@
+city,date,day,period,weather_metric,value
+New York,2026-12-14,Monday,Afternoon,Forecast,Rain showers. Overcast.
+New York,2026-12-14,Monday,Evening,Forecast,Heavy rain. Overcast.
+New York,2026-12-15,Tuesday,Night,Forecast,Rain. Overcast.
+New York,2026-12-15,Tuesday,Morning,Forecast,Rain. Overcast.
+New York,2026-12-15,Tuesday,Afternoon,Forecast,Drizzle. Overcast.
+New York,2026-12-15,Tuesday,Evening,Forecast,Rain showers. Overcast.
+New York,2026-12-16,Wednesday,Night,Forecast,Rain. Overcast.
+New York,2026-12-14,Monday,Afternoon,Temperature,60 °F
+New York,2026-12-14,Monday,Evening,Temperature,60 °F
+New York,2026-12-15,Tuesday,Night,Temperature,62 °F
+New York,2026-12-15,Tuesday,Morning,Temperature,63 °F
+New York,2026-12-15,Tuesday,Afternoon,Temperature,64 °F
+New York,2026-12-15,Tuesday,Evening,Temperature,58 °F
+New York,2026-12-16,Wednesday,Night,Temperature,51 °F
+New York,2026-12-14,Monday,Afternoon,Feels Like,57 °F
+New York,2026-12-14,Monday,Evening,Feels Like,60 °F
+New York,2026-12-15,Tuesday,Night,Feels Like,62 °F
+New York,2026-12-15,Tuesday,Morning,Feels Like,63 °F
+New York,2026-12-15,Tuesday,Afternoon,Feels Like,64 °F
+New York,2026-12-15,Tuesday,Evening,Feels Like,58 °F
+New York,2026-12-16,Wednesday,Night,Feels Like,47 °F
+New York,2026-12-14,Monday,Afternoon,Wind Speed,14 mph
+New York,2026-12-14,Monday,Evening,Wind Speed,22 mph
+New York,2026-12-15,Tuesday,Night,Wind Speed,10 mph
+New York,2026-12-15,Tuesday,Morning,Wind Speed,6 mph
+New York,2026-12-15,Tuesday,Afternoon,Wind Speed,8 mph
+New York,2026-12-15,Tuesday,Evening,Wind Speed,5 mph
+New York,2026-12-16,Wednesday,Night,Wind Speed,10 mph
+New York,2026-12-14,Monday,Afternoon,Wind Direction,"S
+↑"
+New York,2026-12-14,Monday,Evening,Wind Direction,"SE
+↑"
+New York,2026-12-15,Tuesday,Night,Wind Direction,"S
+↑"
+New York,2026-12-15,Tuesday,Morning,Wind Direction,"S
+↑"
+New York,2026-12-15,Tuesday,Afternoon,Wind Direction,"SSW
+↑"
+New York,2026-12-15,Tuesday,Evening,Wind Direction,"WNW
+↑"
+New York,2026-12-16,Wednesday,Night,Wind Direction,"W
+↑"
+New York,2026-12-14,Monday,Afternoon,Humidity,79%
+New York,2026-12-14,Monday,Evening,Humidity,85%
+New York,2026-12-15,Tuesday,Night,Humidity,84%
+New York,2026-12-15,Tuesday,Morning,Humidity,83%
+New York,2026-12-15,Tuesday,Afternoon,Humidity,76%
+New York,2026-12-15,Tuesday,Evening,Humidity,74%
+New York,2026-12-16,Wednesday,Night,Humidity,72%
+New York,2026-12-14,Monday,Afternoon,Dew Point,53 °F
+New York,2026-12-14,Monday,Evening,Dew Point,56 °F
+New York,2026-12-15,Tuesday,Night,Dew Point,58 °F
+New York,2026-12-15,Tuesday,Morning,Dew Point,58 °F
+New York,2026-12-15,Tuesday,Afternoon,Dew Point,56 °F
+New York,2026-12-15,Tuesday,Evening,Dew Point,50 °F
+New York,2026-12-16,Wednesday,Night,Dew Point,42 °F
+New York,2026-12-14,Monday,Afternoon,Visibility,4 mi
+New York,2026-12-14,Monday,Evening,Visibility,2 mi
+New York,2026-12-15,Tuesday,Night,Visibility,4 mi
+New York,2026-12-15,Tuesday,Morning,Visibility,2 mi
+New York,2026-12-15,Tuesday,Afternoon,Visibility,3 mi
+New York,2026-12-15,Tuesday,Evening,Visibility,5 mi
+New York,2026-12-16,Wednesday,Night,Visibility,4 mi
+New York,2026-12-14,Monday,Afternoon,Probability of Precipitation,56%
+New York,2026-12-14,Monday,Evening,Probability of Precipitation,76%
+New York,2026-12-15,Tuesday,Night,Probability of Precipitation,43%
+New York,2026-12-15,Tuesday,Morning,Probability of Precipitation,37%
+New York,2026-12-15,Tuesday,Afternoon,Probability of Precipitation,42%
+New York,2026-12-15,Tuesday,Evening,Probability of Precipitation,54%
+New York,2026-12-16,Wednesday,Night,Probability of Precipitation,62%
+New York,2026-12-14,Monday,Afternoon,Amount of Rain,"0.19"""
+New York,2026-12-14,Monday,Evening,Amount of Rain,"0.56"""
+New York,2026-12-15,Tuesday,Night,Amount of Rain,"0.16"""
+New York,2026-12-15,Tuesday,Morning,Amount of Rain,"0.11"""
+New York,2026-12-15,Tuesday,Afternoon,Amount of Rain,"0.03"""
+New York,2026-12-15,Tuesday,Evening,Amount of Rain,"0.13"""
+New York,2026-12-16,Wednesday,Night,Amount of Rain,"0.17"""
+New York,2026-12-14,Monday,Afternoon,Amount of Snow,"0.00"""
+New York,2026-12-14,Monday,Evening,Amount of Snow,"0.00"""
+New York,2026-12-15,Tuesday,Night,Amount of Snow,"0.00"""
+New York,2026-12-15,Tuesday,Morning,Amount of Snow,"0.00"""
+New York,2026-12-15,Tuesday,Afternoon,Amount of Snow,"0.00"""
+New York,2026-12-15,Tuesday,Evening,Amount of Snow,"0.00"""
+New York,2026-12-16,Wednesday,Night,Amount of Snow,"0.00"""

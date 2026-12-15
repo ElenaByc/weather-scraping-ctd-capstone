@@ -1,0 +1,8 @@
+city,date,day,period,dew_point_f,feels_like_f,forecast,humidity_pct,precipitation_probability_pct,rain_amount_in,snow_amount_in,temperature_f,visibility_mi,wind_direction,wind_speed_mph
+"Dublin, CA, USA",2026-12-14,Monday,Evening,41,44,Clear,89,0,0.0,0.0,44,5,SE,2
+"Dublin, CA, USA",2026-12-15,Tuesday,Night,40,43,Scattered clouds,90,0,0.0,0.0,43,5,SSW,1
+"Dublin, CA, USA",2026-12-15,Tuesday,Morning,42,44,High level clouds,93,0,0.0,0.0,44,6,NNE,3
+"Dublin, CA, USA",2026-12-15,Tuesday,Afternoon,44,59,Sunny,59,0,0.0,0.0,59,8,NNE,4
+"Dublin, CA, USA",2026-12-15,Tuesday,Evening,41,45,Partly cloudy,88,0,0.0,0.0,45,6,ENE,3
+"Dublin, CA, USA",2026-12-16,Wednesday,Night,39,41,High level clouds,93,0,0.0,0.0,41,5,ENE,3
+"Dublin, CA, USA",2026-12-16,Wednesday,Morning,36,43,Overcast,77,0,0.0,0.0,43,6,NE,1

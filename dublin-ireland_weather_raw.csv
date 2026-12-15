@@ -1,0 +1,85 @@
+city,date,day,period,weather_metric,value
+Dublin,2026-12-14,Monday,Evening,Forecast,Drizzle. Overcast.
+Dublin,2026-12-15,Tuesday,Night,Forecast,Sprin­kles. Overcast.
+Dublin,2026-12-15,Tuesday,Morning,Forecast,Sprin­kles. Overcast.
+Dublin,2026-12-15,Tuesday,Afternoon,Forecast,Rain showers. Overcast.
+Dublin,2026-12-15,Tuesday,Evening,Forecast,Rain. Overcast.
+Dublin,2026-12-16,Wednesday,Night,Forecast,Rain. Overcast.
+Dublin,2026-12-16,Wednesday,Morning,Forecast,Drizzle. Overcast.
+Dublin,2026-12-14,Monday,Evening,Temperature,56 °F
+Dublin,2026-12-15,Tuesday,Night,Temperature,50 °F
+Dublin,2026-12-15,Tuesday,Morning,Temperature,51 °F
+Dublin,2026-12-15,Tuesday,Afternoon,Temperature,55 °F
+Dublin,2026-12-15,Tuesday,Evening,Temperature,50 °F
+Dublin,2026-12-16,Wednesday,Night,Temperature,51 °F
+Dublin,2026-12-16,Wednesday,Morning,Temperature,45 °F
+Dublin,2026-12-14,Monday,Evening,Feels Like,54 °F
+Dublin,2026-12-15,Tuesday,Night,Feels Like,49 °F
+Dublin,2026-12-15,Tuesday,Morning,Feels Like,51 °F
+Dublin,2026-12-15,Tuesday,Afternoon,Feels Like,51 °F
+Dublin,2026-12-15,Tuesday,Evening,Feels Like,48 °F
+Dublin,2026-12-16,Wednesday,Night,Feels Like,47 °F
+Dublin,2026-12-16,Wednesday,Morning,Feels Like,40 °F
+Dublin,2026-12-14,Monday,Evening,Wind Speed,7 mph
+Dublin,2026-12-15,Tuesday,Night,Wind Speed,4 mph
+Dublin,2026-12-15,Tuesday,Morning,Wind Speed,3 mph
+Dublin,2026-12-15,Tuesday,Afternoon,Wind Speed,14 mph
+Dublin,2026-12-15,Tuesday,Evening,Wind Speed,7 mph
+Dublin,2026-12-16,Wednesday,Night,Wind Speed,9 mph
+Dublin,2026-12-16,Wednesday,Morning,Wind Speed,9 mph
+Dublin,2026-12-14,Monday,Evening,Wind Direction,"WSW
+↑"
+Dublin,2026-12-15,Tuesday,Night,Wind Direction,"SSW
+↑"
+Dublin,2026-12-15,Tuesday,Morning,Wind Direction,"S
+↑"
+Dublin,2026-12-15,Tuesday,Afternoon,Wind Direction,"SSW
+↑"
+Dublin,2026-12-15,Tuesday,Evening,Wind Direction,"WSW
+↑"
+Dublin,2026-12-16,Wednesday,Night,Wind Direction,"W
+↑"
+Dublin,2026-12-16,Wednesday,Morning,Wind Direction,"SW
+↑"
+Dublin,2026-12-14,Monday,Evening,Humidity,85%
+Dublin,2026-12-15,Tuesday,Night,Humidity,83%
+Dublin,2026-12-15,Tuesday,Morning,Humidity,85%
+Dublin,2026-12-15,Tuesday,Afternoon,Humidity,80%
+Dublin,2026-12-15,Tuesday,Evening,Humidity,82%
+Dublin,2026-12-16,Wednesday,Night,Humidity,81%
+Dublin,2026-12-16,Wednesday,Morning,Humidity,78%
+Dublin,2026-12-14,Monday,Evening,Dew Point,51 °F
+Dublin,2026-12-15,Tuesday,Night,Dew Point,45 °F
+Dublin,2026-12-15,Tuesday,Morning,Dew Point,46 °F
+Dublin,2026-12-15,Tuesday,Afternoon,Dew Point,49 °F
+Dublin,2026-12-15,Tuesday,Evening,Dew Point,45 °F
+Dublin,2026-12-16,Wednesday,Night,Dew Point,45 °F
+Dublin,2026-12-16,Wednesday,Morning,Dew Point,38 °F
+Dublin,2026-12-14,Monday,Evening,Visibility,3 mi
+Dublin,2026-12-15,Tuesday,Night,Visibility,5 mi
+Dublin,2026-12-15,Tuesday,Morning,Visibility,4 mi
+Dublin,2026-12-15,Tuesday,Afternoon,Visibility,3 mi
+Dublin,2026-12-15,Tuesday,Evening,Visibility,3 mi
+Dublin,2026-12-16,Wednesday,Night,Visibility,4 mi
+Dublin,2026-12-16,Wednesday,Morning,Visibility,5 mi
+Dublin,2026-12-14,Monday,Evening,Probability of Precipitation,16%
+Dublin,2026-12-15,Tuesday,Night,Probability of Precipitation,0%
+Dublin,2026-12-15,Tuesday,Morning,Probability of Precipitation,22%
+Dublin,2026-12-15,Tuesday,Afternoon,Probability of Precipitation,64%
+Dublin,2026-12-15,Tuesday,Evening,Probability of Precipitation,48%
+Dublin,2026-12-16,Wednesday,Night,Probability of Precipitation,37%
+Dublin,2026-12-16,Wednesday,Morning,Probability of Precipitation,10%
+Dublin,2026-12-14,Monday,Evening,Amount of Rain,"0.02"""
+Dublin,2026-12-15,Tuesday,Night,Amount of Rain,"0.01"""
+Dublin,2026-12-15,Tuesday,Morning,Amount of Rain,"0.03"""
+Dublin,2026-12-15,Tuesday,Afternoon,Amount of Rain,"0.11"""
+Dublin,2026-12-15,Tuesday,Evening,Amount of Rain,"0.13"""
+Dublin,2026-12-16,Wednesday,Night,Amount of Rain,"0.06"""
+Dublin,2026-12-16,Wednesday,Morning,Amount of Rain,"0.02"""
+Dublin,2026-12-14,Monday,Evening,Amount of Snow,"0.00"""
+Dublin,2026-12-15,Tuesday,Night,Amount of Snow,"0.00"""
+Dublin,2026-12-15,Tuesday,Morning,Amount of Snow,"0.00"""
+Dublin,2026-12-15,Tuesday,Afternoon,Amount of Snow,"0.00"""
+Dublin,2026-12-15,Tuesday,Evening,Amount of Snow,"0.00"""
+Dublin,2026-12-16,Wednesday,Night,Amount of Snow,"0.00"""
+Dublin,2026-12-16,Wednesday,Morning,Amount of Snow,"0.00"""

@@ -1,0 +1,85 @@
+city,date,day,period,weather_metric,value
+San Francisco,2026-12-14,Monday,Morning,Forecast,Sunny.
+San Francisco,2026-12-14,Monday,Afternoon,Forecast,Sunny.
+San Francisco,2026-12-14,Monday,Evening,Forecast,Clear.
+San Francisco,2026-12-15,Tuesday,Night,Forecast,Mostly clear.
+San Francisco,2026-12-15,Tuesday,Morning,Forecast,Partly cloudy.
+San Francisco,2026-12-15,Tuesday,Afternoon,Forecast,High level clouds.
+San Francisco,2026-12-15,Tuesday,Evening,Forecast,Mostly clear.
+San Francisco,2026-12-14,Monday,Morning,Temperature,48 °F
+San Francisco,2026-12-14,Monday,Afternoon,Temperature,59 °F
+San Francisco,2026-12-14,Monday,Evening,Temperature,52 °F
+San Francisco,2026-12-15,Tuesday,Night,Temperature,49 °F
+San Francisco,2026-12-15,Tuesday,Morning,Temperature,49 °F
+San Francisco,2026-12-15,Tuesday,Afternoon,Temperature,58 °F
+San Francisco,2026-12-15,Tuesday,Evening,Temperature,50 °F
+San Francisco,2026-12-14,Monday,Morning,Feels Like,47 °F
+San Francisco,2026-12-14,Monday,Afternoon,Feels Like,59 °F
+San Francisco,2026-12-14,Monday,Evening,Feels Like,52 °F
+San Francisco,2026-12-15,Tuesday,Night,Feels Like,49 °F
+San Francisco,2026-12-15,Tuesday,Morning,Feels Like,47 °F
+San Francisco,2026-12-15,Tuesday,Afternoon,Feels Like,57 °F
+San Francisco,2026-12-15,Tuesday,Evening,Feels Like,48 °F
+San Francisco,2026-12-14,Monday,Morning,Wind Speed,4 mph
+San Francisco,2026-12-14,Monday,Afternoon,Wind Speed,2 mph
+San Francisco,2026-12-14,Monday,Evening,Wind Speed,1 mph
+San Francisco,2026-12-15,Tuesday,Night,Wind Speed,2 mph
+San Francisco,2026-12-15,Tuesday,Morning,Wind Speed,5 mph
+San Francisco,2026-12-15,Tuesday,Afternoon,Wind Speed,7 mph
+San Francisco,2026-12-15,Tuesday,Evening,Wind Speed,4 mph
+San Francisco,2026-12-14,Monday,Morning,Wind Direction,"ENE
+↑"
+San Francisco,2026-12-14,Monday,Afternoon,Wind Direction,"NW
+↑"
+San Francisco,2026-12-14,Monday,Evening,Wind Direction,"W
+↑"
+San Francisco,2026-12-15,Tuesday,Night,Wind Direction,"NNE
+↑"
+San Francisco,2026-12-15,Tuesday,Morning,Wind Direction,"NNE
+↑"
+San Francisco,2026-12-15,Tuesday,Afternoon,Wind Direction,"N
+↑"
+San Francisco,2026-12-15,Tuesday,Evening,Wind Direction,"N
+↑"
+San Francisco,2026-12-14,Monday,Morning,Humidity,80%
+San Francisco,2026-12-14,Monday,Afternoon,Humidity,65%
+San Francisco,2026-12-14,Monday,Evening,Humidity,90%
+San Francisco,2026-12-15,Tuesday,Night,Humidity,95%
+San Francisco,2026-12-15,Tuesday,Morning,Humidity,92%
+San Francisco,2026-12-15,Tuesday,Afternoon,Humidity,66%
+San Francisco,2026-12-15,Tuesday,Evening,Humidity,87%
+San Francisco,2026-12-14,Monday,Morning,Dew Point,42 °F
+San Francisco,2026-12-14,Monday,Afternoon,Dew Point,48 °F
+San Francisco,2026-12-14,Monday,Evening,Dew Point,49 °F
+San Francisco,2026-12-15,Tuesday,Night,Dew Point,47 °F
+San Francisco,2026-12-15,Tuesday,Morning,Dew Point,47 °F
+San Francisco,2026-12-15,Tuesday,Afternoon,Dew Point,46 °F
+San Francisco,2026-12-15,Tuesday,Evening,Dew Point,46 °F
+San Francisco,2026-12-14,Monday,Morning,Visibility,7 mi
+San Francisco,2026-12-14,Monday,Afternoon,Visibility,7 mi
+San Francisco,2026-12-14,Monday,Evening,Visibility,5 mi
+San Francisco,2026-12-15,Tuesday,Night,Visibility,4 mi
+San Francisco,2026-12-15,Tuesday,Morning,Visibility,6 mi
+San Francisco,2026-12-15,Tuesday,Afternoon,Visibility,7 mi
+San Francisco,2026-12-15,Tuesday,Evening,Visibility,6 mi
+San Francisco,2026-12-14,Monday,Morning,Probability of Precipitation,0%
+San Francisco,2026-12-14,Monday,Afternoon,Probability of Precipitation,0%
+San Francisco,2026-12-14,Monday,Evening,Probability of Precipitation,0%
+San Francisco,2026-12-15,Tuesday,Night,Probability of Precipitation,0%
+San Francisco,2026-12-15,Tuesday,Morning,Probability of Precipitation,0%
+San Francisco,2026-12-15,Tuesday,Afternoon,Probability of Precipitation,0%
+San Francisco,2026-12-15,Tuesday,Evening,Probability of Precipitation,0%
+San Francisco,2026-12-14,Monday,Morning,Amount of Rain,"0.00"""
+San Francisco,2026-12-14,Monday,Afternoon,Amount of Rain,"0.00"""
+San Francisco,2026-12-14,Monday,Evening,Amount of Rain,"0.00"""
+San Francisco,2026-12-15,Tuesday,Night,Amount of Rain,"0.00"""
+San Francisco,2026-12-15,Tuesday,Morning,Amount of Rain,"0.00"""
+San Francisco,2026-12-15,Tuesday,Afternoon,Amount of Rain,"0.00"""
+San Francisco,2026-12-15,Tuesday,Evening,Amount of Rain,"0.00"""
+San Francisco,2026-12-14,Monday,Morning,Amount of Snow,"0.00"""
+San Francisco,2026-12-14,Monday,Afternoon,Amount of Snow,"0.00"""
+San Francisco,2026-12-14,Monday,Evening,Amount of Snow,"0.00"""
+San Francisco,2026-12-15,Tuesday,Night,Amount of Snow,"0.00"""
+San Francisco,2026-12-15,Tuesday,Morning,Amount of Snow,"0.00"""
+San Francisco,2026-12-15,Tuesday,Afternoon,Amount of Snow,"0.00"""
+San Francisco,2026-12-15,Tuesday,Evening,Amount of Snow,"0.00"""

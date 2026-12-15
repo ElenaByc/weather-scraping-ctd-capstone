@@ -1,0 +1,85 @@
+city,date,day,period,weather_metric,value
+Los Angeles,2026-12-14,Monday,Morning,Forecast,Sunny.
+Los Angeles,2026-12-14,Monday,Afternoon,Forecast,Sunny.
+Los Angeles,2026-12-14,Monday,Evening,Forecast,Clear.
+Los Angeles,2026-12-15,Tuesday,Night,Forecast,Clear.
+Los Angeles,2026-12-15,Tuesday,Morning,Forecast,Sunny.
+Los Angeles,2026-12-15,Tuesday,Afternoon,Forecast,Sunny.
+Los Angeles,2026-12-15,Tuesday,Evening,Forecast,Clear.
+Los Angeles,2026-12-14,Monday,Morning,Temperature,56 °F
+Los Angeles,2026-12-14,Monday,Afternoon,Temperature,74 °F
+Los Angeles,2026-12-14,Monday,Evening,Temperature,58 °F
+Los Angeles,2026-12-15,Tuesday,Night,Temperature,52 °F
+Los Angeles,2026-12-15,Tuesday,Morning,Temperature,60 °F
+Los Angeles,2026-12-15,Tuesday,Afternoon,Temperature,74 °F
+Los Angeles,2026-12-15,Tuesday,Evening,Temperature,58 °F
+Los Angeles,2026-12-14,Monday,Morning,Feels Like,56 °F
+Los Angeles,2026-12-14,Monday,Afternoon,Feels Like,75 °F
+Los Angeles,2026-12-14,Monday,Evening,Feels Like,58 °F
+Los Angeles,2026-12-15,Tuesday,Night,Feels Like,52 °F
+Los Angeles,2026-12-15,Tuesday,Morning,Feels Like,60 °F
+Los Angeles,2026-12-15,Tuesday,Afternoon,Feels Like,76 °F
+Los Angeles,2026-12-15,Tuesday,Evening,Feels Like,58 °F
+Los Angeles,2026-12-14,Monday,Morning,Wind Speed,3 mph
+Los Angeles,2026-12-14,Monday,Afternoon,Wind Speed,5 mph
+Los Angeles,2026-12-14,Monday,Evening,Wind Speed,3 mph
+Los Angeles,2026-12-15,Tuesday,Night,Wind Speed,3 mph
+Los Angeles,2026-12-15,Tuesday,Morning,Wind Speed,1 mph
+Los Angeles,2026-12-15,Tuesday,Afternoon,Wind Speed,3 mph
+Los Angeles,2026-12-15,Tuesday,Evening,Wind Speed,2 mph
+Los Angeles,2026-12-14,Monday,Morning,Wind Direction,"NNW
+↑"
+Los Angeles,2026-12-14,Monday,Afternoon,Wind Direction,"WSW
+↑"
+Los Angeles,2026-12-14,Monday,Evening,Wind Direction,"NNW
+↑"
+Los Angeles,2026-12-15,Tuesday,Night,Wind Direction,"N
+↑"
+Los Angeles,2026-12-15,Tuesday,Morning,Wind Direction,"N
+↑"
+Los Angeles,2026-12-15,Tuesday,Afternoon,Wind Direction,"WSW
+↑"
+Los Angeles,2026-12-15,Tuesday,Evening,Wind Direction,"NNW
+↑"
+Los Angeles,2026-12-14,Monday,Morning,Humidity,29%
+Los Angeles,2026-12-14,Monday,Afternoon,Humidity,19%
+Los Angeles,2026-12-14,Monday,Evening,Humidity,39%
+Los Angeles,2026-12-15,Tuesday,Night,Humidity,47%
+Los Angeles,2026-12-15,Tuesday,Morning,Humidity,38%
+Los Angeles,2026-12-15,Tuesday,Afternoon,Humidity,22%
+Los Angeles,2026-12-15,Tuesday,Evening,Humidity,47%
+Los Angeles,2026-12-14,Monday,Morning,Dew Point,24 °F
+Los Angeles,2026-12-14,Monday,Afternoon,Dew Point,29 °F
+Los Angeles,2026-12-14,Monday,Evening,Dew Point,33 °F
+Los Angeles,2026-12-15,Tuesday,Night,Dew Point,33 °F
+Los Angeles,2026-12-15,Tuesday,Morning,Dew Point,34 °F
+Los Angeles,2026-12-15,Tuesday,Afternoon,Dew Point,33 °F
+Los Angeles,2026-12-15,Tuesday,Evening,Dew Point,38 °F
+Los Angeles,2026-12-14,Monday,Morning,Visibility,8 mi
+Los Angeles,2026-12-14,Monday,Afternoon,Visibility,8 mi
+Los Angeles,2026-12-14,Monday,Evening,Visibility,7 mi
+Los Angeles,2026-12-15,Tuesday,Night,Visibility,6 mi
+Los Angeles,2026-12-15,Tuesday,Morning,Visibility,7 mi
+Los Angeles,2026-12-15,Tuesday,Afternoon,Visibility,8 mi
+Los Angeles,2026-12-15,Tuesday,Evening,Visibility,6 mi
+Los Angeles,2026-12-14,Monday,Morning,Probability of Precipitation,0%
+Los Angeles,2026-12-14,Monday,Afternoon,Probability of Precipitation,0%
+Los Angeles,2026-12-14,Monday,Evening,Probability of Precipitation,0%
+Los Angeles,2026-12-15,Tuesday,Night,Probability of Precipitation,0%
+Los Angeles,2026-12-15,Tuesday,Morning,Probability of Precipitation,0%
+Los Angeles,2026-12-15,Tuesday,Afternoon,Probability of Precipitation,0%
+Los Angeles,2026-12-15,Tuesday,Evening,Probability of Precipitation,0%
+Los Angeles,2026-12-14,Monday,Morning,Amount of Rain,"0.00"""
+Los Angeles,2026-12-14,Monday,Afternoon,Amount of Rain,"0.00"""
+Los Angeles,2026-12-14,Monday,Evening,Amount of Rain,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Night,Amount of Rain,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Morning,Amount of Rain,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Afternoon,Amount of Rain,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Evening,Amount of Rain,"0.00"""
+Los Angeles,2026-12-14,Monday,Morning,Amount of Snow,"0.00"""
+Los Angeles,2026-12-14,Monday,Afternoon,Amount of Snow,"0.00"""
+Los Angeles,2026-12-14,Monday,Evening,Amount of Snow,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Night,Amount of Snow,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Morning,Amount of Snow,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Afternoon,Amount of Snow,"0.00"""
+Los Angeles,2026-12-15,Tuesday,Evening,Amount of Snow,"0.00"""

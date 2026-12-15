@@ -1,15 +1,34 @@
 
 import pandas as pd
+import argparse
+from pathlib import Path
+from cities import CITIES, get_city_display_name
 
-INPUT_FILE = "dublin_weather_raw.csv"
-OUTPUT_FILE = "dublin_weather_clean.csv"
+def clean_weather(city_key):
+    input_file = f"{city_key}_weather_raw.csv"
+    output_file = f"{city_key}_weather_clean.csv"
 
+    if not Path(input_file).exists():
+        print(f"Error: Raw data file '{input_file}' not found.")
+        return
 
-def clean_weather():
     # Load the raw CSV file into a Pandas DataFrame
-    df = pd.read_csv(INPUT_FILE)
+    df = pd.read_csv(input_file)
+
+    # Replace the city name with its full display name
+    city_name = get_city_display_name(CITIES[city_key])
+    df["city"] = city_name
+
+    # Verify that Pandas recognizes the CSV text columns as str.
+    # Testing confirms that include="str" selects all six columns.
+    print("Column dtypes:")
+    print(df.dtypes)
+
+    print("\nColumns selected by include='str':")
+    print(df.select_dtypes(include="str").columns.tolist())
 
     # Display the original dataset statistics before cleaning
+    print()
     print("BEFORE CLEANING")
     print(f"Number of records: {len(df)}")
     print(f"Missing values:\n{df.isnull().sum()}")
@@ -27,7 +46,7 @@ def clean_weather():
 
     # Remove rows with missing values in required columns
     required_columns = [
-        "city", "day", "period", "weather_metric", "value"
+        "city", "date", "day", "period", "weather_metric", "value"
     ]
     clean_df = clean_df.dropna(subset=required_columns)
 
@@ -61,10 +80,20 @@ def clean_weather():
 
     # Keep only valid compass directions in wind direction values
     wind_mask = clean_df["weather_metric"] == "Wind Direction"
-    clean_df.loc[wind_mask, "value"] = (
-        clean_df.loc[wind_mask, "value"]
-        .str.extract(r"\b(NNE|ENE|ESE|SSE|SSW|WSW|WNW|NNW|N|NE|SE|S|SW|NW|E|W)\b", expand=False)
+    
+    extracted_directions = clean_df.loc[wind_mask, "value"].str.extract(
+        r"\b(NNE|ENE|ESE|SSE|SSW|WSW|WNW|NNW|N|NE|SE|S|SW|NW|E|W)\b",
+        expand=False
     )
+
+    # Check for wind direction values that could not be recognized
+    invalid_directions = extracted_directions.isna()
+
+    if invalid_directions.any():
+        print("Warning: Unrecognized wind direction values:")
+        print(clean_df.loc[wind_mask, "value"][invalid_directions].tolist())
+
+    clean_df.loc[wind_mask, "value"] = extracted_directions
 
     # Clean forecast descriptions:
     # Remove a hidden soft hyphen found in the scraped text,
@@ -89,7 +118,7 @@ def clean_weather():
 
     # Reshape the data so each forecast period occupies one row
     wide_df = clean_df.pivot(
-        index=["city", "day", "period"],
+        index=["city", "date", "day", "period"],
         columns="metric_column",
         values="value"
     ).reset_index()
@@ -106,18 +135,14 @@ def clean_weather():
         wide_df[column] = pd.to_numeric(wide_df[column], errors="coerce")
 
     # Sort forecast periods in chronological order
-    day_order = ["Friday", "Saturday", "Sunday"]
     period_order = ["Night", "Morning", "Afternoon", "Evening"]
 
-    wide_df["day"] = pd.Categorical(
-        wide_df["day"], categories=day_order, ordered=True
-    )
     wide_df["period"] = pd.Categorical(
         wide_df["period"], categories=period_order, ordered=True
     )
 
     wide_df = wide_df.sort_values(
-        ["day", "period"]
+        ["date", "period"]
     ).reset_index(drop=True)
 
     # Display the cleaned dataset statistics
@@ -129,10 +154,14 @@ def clean_weather():
     print(wide_df.to_string(index=False))
 
     # Save the cleaned and transformed dataset to a new CSV file
-    wide_df.to_csv(OUTPUT_FILE, index=False)
+    wide_df.to_csv(output_file, index=False)
 
-    print(f"\nSaved {len(wide_df)} records to {OUTPUT_FILE}")
+    print(f"\nSaved {len(wide_df)} records to {output_file}")
 
 
 if __name__ == "__main__":
-    clean_weather()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("city", choices=CITIES.keys())
+    args = parser.parse_args()
+
+    clean_weather(args.city)

@@ -142,86 +142,95 @@ def load_database():
             )
             city_id = result.fetchone()[0]
 
-            added = 0
-            updated = 0
+            # Retrieve existing forecasts for this city
+            result = conn.execute("""
+                SELECT forecast_id, date, period
+                FROM weather_forecasts
+                WHERE city_id = ?
+            """, (city_id,))
 
-            # Process each forecast record
-            for _, row in df.iterrows():
+            existing_forecasts = {
+                (row[1], row[2]): row[0]
+                for row in result.fetchall()
+            }
 
-                # Check whether this forecast already exists
-                result = conn.execute("""
-                    SELECT forecast_id
-                    FROM weather_forecasts
-                    WHERE city_id = ? AND date = ? AND period = ?
-                """, (city_id, row["date"], row["period"]))
+            update_rows = []
+            insert_rows = []
 
-                existing = result.fetchone()
+            # Separate existing forecasts from new forecasts
+            for row in df.itertuples(index=False):
+                forecast_key = (row.date, row.period)
 
-                if existing:
-                    # Update the existing forecast record
-                    conn.execute("""
-                        UPDATE weather_forecasts
-                        SET day = ?,
-                            forecast = ?,
-                            temperature_f = ?,
-                            feels_like_f = ?,
-                            wind_speed_mph = ?,
-                            wind_direction = ?,
-                            humidity_pct = ?,
-                            dew_point_f = ?,
-                            visibility_mi = ?,
-                            precipitation_probability_pct = ?,
-                            rain_amount_in = ?,
-                            snow_amount_in = ?
-                        WHERE forecast_id = ?
-                    """, (
-                        row["day"],
-                        row["forecast"],
-                        row["temperature_f"],
-                        row["feels_like_f"],
-                        row["wind_speed_mph"],
-                        row["wind_direction"],
-                        row["humidity_pct"],
-                        row["dew_point_f"],
-                        row["visibility_mi"],
-                        row["precipitation_probability_pct"],
-                        row["rain_amount_in"],
-                        row["snow_amount_in"],
-                        existing[0]
-                    ))
+                forecast_values = (
+                    row.day,
+                    row.forecast,
+                    row.temperature_f,
+                    row.feels_like_f,
+                    row.wind_speed_mph,
+                    row.wind_direction,
+                    row.humidity_pct,
+                    row.dew_point_f,
+                    row.visibility_mi,
+                    row.precipitation_probability_pct,
+                    row.rain_amount_in,
+                    row.snow_amount_in
+                )
 
-                    updated += 1
-
+                if forecast_key in existing_forecasts:
+                    update_rows.append(
+                        forecast_values + (existing_forecasts[forecast_key],)
+                    )
                 else:
-                    # Insert a new forecast record
-                    conn.execute("""
-                        INSERT INTO weather_forecasts (
-                            city_id, date, day, period, forecast,
-                            temperature_f, feels_like_f, wind_speed_mph,
-                            wind_direction, humidity_pct, dew_point_f,
-                            visibility_mi, precipitation_probability_pct,
-                            rain_amount_in, snow_amount_in
-                        )
-                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                    """, (
+                    insert_rows.append((
                         city_id,
-                        row["date"],
-                        row["day"],
-                        row["period"],
-                        row["forecast"],
-                        row["temperature_f"],
-                        row["feels_like_f"],
-                        row["wind_speed_mph"],
-                        row["wind_direction"],
-                        row["humidity_pct"],
-                        row["dew_point_f"],
-                        row["visibility_mi"],
-                        row["precipitation_probability_pct"],
-                        row["rain_amount_in"],
-                        row["snow_amount_in"]
+                        row.date,
+                        row.day,
+                        row.period,
+                        row.forecast,
+                        row.temperature_f,
+                        row.feels_like_f,
+                        row.wind_speed_mph,
+                        row.wind_direction,
+                        row.humidity_pct,
+                        row.dew_point_f,
+                        row.visibility_mi,
+                        row.precipitation_probability_pct,
+                        row.rain_amount_in,
+                        row.snow_amount_in
                     ))
 
-                    added += 1
+            # Update existing forecast records in batches
+            conn.executemany("""
+                UPDATE weather_forecasts
+                SET day = ?,
+                    forecast = ?,
+                    temperature_f = ?,
+                    feels_like_f = ?,
+                    wind_speed_mph = ?,
+                    wind_direction = ?,
+                    humidity_pct = ?,
+                    dew_point_f = ?,
+                    visibility_mi = ?,
+                    precipitation_probability_pct = ?,
+                    rain_amount_in = ?,
+                    snow_amount_in = ?
+                WHERE forecast_id = ?
+            """, update_rows)
+
+            # Insert new forecast records in batches
+            conn.executemany("""
+                INSERT INTO weather_forecasts (
+                    city_id, date, day, period, forecast,
+                    temperature_f, feels_like_f, wind_speed_mph,
+                    wind_direction, humidity_pct, dew_point_f,
+                    visibility_mi, precipitation_probability_pct,
+                    rain_amount_in, snow_amount_in
+                )
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """, insert_rows)
+
+            added = len(insert_rows)
+            updated = len(update_rows)
 
             print(
                 f"{expected_city}: {added} added, {updated} updated."
